@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneha Chandra — GitHub Stats Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading -->
+  <div id="loading" class="loading-screen">
+    <div class="spinner"></div>
+    <p>Loading GitHub stats...</p>
+  </div>
+
+  <!-- Main Content -->
+  <div id="content" style="display:none;">
+
+    <header>
+      <div class="header-inner">
+        <div class="profile-section">
+          <img id="avatar" class="avatar" src="" alt="Profile photo">
+          <div class="profile-info">
+            <h1 id="user-name"></h1>
+            <p id="user-login" class="login"></p>
+            <p id="user-bio" class="bio"></p>
+            <div class="profile-meta">
+              <span id="user-location"></span>
+              <span id="user-company"></span>
+            </div>
+            <a id="profile-link" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+              View on GitHub →
+            </a>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-repos">—</span>
+            <span class="stat-label">Public Repos</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-stars">—</span>
+            <span class="stat-label">Total Stars</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-forks">—</span>
+            <span class="stat-label">Total Forks</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-followers">—</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-following">—</span>
+            <span class="stat-label">Following</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- Language Chart -->
+      <section class="section">
+        <h2 class="section-title">🧑‍💻 Languages Used</h2>
+        <div class="lang-bar" id="lang-bars"></div>
+        <div class="lang-legend" id="lang-legend"></div>
+      </section>
+
+      <!-- Repo Browser -->
+      <section class="section">
+        <div class="repo-browser-header">
+          <h2 class="section-title">📁 Repositories</h2>
+          <div class="filters">
+            <input id="search-input" type="text" placeholder="Search repos...">
+            <select id="lang-filter">
+              <option value="">All Languages</option>
+            </select>
+            <select id="sort-select">
+              <option value="stars">Sort: Stars</option>
+              <option value="updated">Sort: Recently Updated</option>
+              <option value="name">Sort: Name</option>
+            </select>
+          </div>
+        </div>
+        <div id="repo-grid" class="repo-grid"></div>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>
+        Powered by the <a href="https://docs.github.com/en/rest" target="_blank">GitHub REST API</a> ·
+        Built by <a href="https://github.com/Sneha-chandra" target="_blank">Sneha Chandra</a> ·
+        <a href="https://sneha-chandra.github.io/portfolio" target="_blank">Portfolio</a>
+      </p>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
